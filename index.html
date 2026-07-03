@@ -1,495 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PharmaCare - Pharmacy Landing Page</title>
+    <title>Flower Shop</title>
 
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
 
-<header>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-success" href="#">
+            🌸 Flower Shop
+        </a>
 
-<nav class="navbar">
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-<div class="logo">
-<i class="fa-solid fa-heart-pulse"></i>
-<span>PharmaCare</span>
-</div>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
 
-<ul class="nav-links">
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#services">Services</a></li>
-<li><a href="#products">Products</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
+                <li class="nav-item">
+                    <a class="nav-link" href="shop.html">Shop</a>
+                </li>
 
-<a href="#contact" class="btn">Order Now</a>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
 
-<div class="menu-btn">
-<i class="fa-solid fa-bars"></i>
-</div>
-
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
 </nav>
 
-</header>
-
-<!-- ================= Hero ================= -->
-
-<section class="hero" id="home">
-
-<div class="hero-text">
-
-<h1>
-Your Health,
-<span>Our Priority</span>
-</h1>
-
-<p>
-
-We provide genuine medicines, healthcare products,
-professional pharmacists and fast delivery to keep
-you and your family healthy.
-
-</p>
-
-<div class="hero-buttons">
-
-<a href="#products" class="hero-btn">
-Shop Now
-</a>
-
-<a href="#contact" class="outline-btn">
-Contact Us
-</a>
-
-</div>
-
-</div>
-
-<div class="hero-image">
-
-<img src="images/hero.jpg" alt="Pharmacy">
-
-</div>
-
-</section>
-<!-- ================= About ================= -->
-
-<section class="about" id="about">
-
-    <div class="about-image">
-        <img src="images/about.jpg" alt="About Pharmacy">
-    </div>
-
-    <div class="about-content">
-
-        <h2>About Our Pharmacy</h2>
+<!-- Hero -->
+<section class="hero text-center">
+    <div class="container">
+        <h1>Fresh Flowers For Every Occasion 🌷</h1>
 
         <p>
-            PharmaCare is committed to providing high-quality medicines,
-            healthcare products, and trusted pharmaceutical services.
-            Our experienced pharmacists are always ready to help you with
-            professional advice and the best healthcare solutions.
+            Beautiful flowers and gifts delivered with love.
         </p>
 
-        <div class="about-features">
-
-            <div class="feature">
-                <i class="fa-solid fa-circle-check"></i>
-                <span>Licensed Pharmacy</span>
-            </div>
-
-            <div class="feature">
-                <i class="fa-solid fa-circle-check"></i>
-                <span>Experienced Pharmacists</span>
-            </div>
-
-            <div class="feature">
-                <i class="fa-solid fa-circle-check"></i>
-                <span>Fast Home Delivery</span>
-            </div>
-
-            <div class="feature">
-                <i class="fa-solid fa-circle-check"></i>
-                <span>24/7 Customer Support</span>
-            </div>
-
-        </div>
-
+        <a href="shop.html" class="btn btn-success">
+            Shop Now
+        </a>
     </div>
+</section>
+
+<!-- Featured Products -->
+
+<section class="container my-5">
+
+<h2 class="text-center mb-4">
+Featured Flowers
+</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>Rose Bouquet</h5>
+
+<p>$20</p>
+
+<button class="btn btn-success w-100 add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=500"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>Tulip Flowers</h5>
+
+<p>$18</p>
+
+<button class="btn btn-success w-100 add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?w=500"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>Sunflower</h5>
+
+<p>$15</p>
+
+<button class="btn btn-success w-100 add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
 
 </section>
 
-<!-- ================= Services ================= -->
+<!-- Footer -->
 
-<section class="services" id="services">
+<footer class="bg-success text-white text-center p-3">
 
-    <div class="section-title">
-        <h2>Our Services</h2>
-        <p>Everything you need to stay healthy.</p>
-    </div>
-
-    <div class="service-container">
-
-        <div class="service-card">
-
-            <i class="fa-solid fa-capsules"></i>
-
-            <h3>Medicines</h3>
-
-            <p>
-                Original medicines from trusted pharmaceutical companies.
-            </p>
-
-        </div>
-
-        <div class="service-card">
-
-            <i class="fa-solid fa-truck-fast"></i>
-
-            <h3>Home Delivery</h3>
-
-            <p>
-                Fast and secure delivery directly to your doorstep.
-            </p>
-
-        </div>
-
-        <div class="service-card">
-
-            <i class="fa-solid fa-user-doctor"></i>
-
-            <h3>Consultation</h3>
-
-            <p>
-                Professional consultation from licensed pharmacists.
-            </p>
-
-        </div>
-
-        <div class="service-card">
-
-            <i class="fa-solid fa-notes-medical"></i>
-
-            <h3>Medical Supplies</h3>
-
-            <p>
-                Medical equipment and healthcare products for daily use.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- ================= Products ================= -->
-
-<section class="products" id="products">
-
-    <div class="section-title">
-        <h2>Featured Products</h2>
-        <p>Best-selling healthcare products.</p>
-    </div>
-
-    <div class="product-container">
-
-        <div class="product-card">
-
-            <img src="images/product1.jpg" alt="Vitamin C">
-
-            <h3>Vitamin C</h3>
-
-            <p>
-                Boost your immune system with high-quality Vitamin C.
-            </p>
-
-            <span class="price">$15</span>
-
-            <a href="#" class="product-btn">Buy Now</a>
-
-        </div>
-
-        <div class="product-card">
-
-            <img src="images/product2.jpg" alt="Pain Relief">
-
-            <h3>Pain Relief</h3>
-
-            <p>
-                Effective pain relief tablets for headaches and muscle pain.
-            </p>
-
-            <span class="price">$12</span>
-
-            <a href="#" class="product-btn">Buy Now</a>
-
-        </div>
-
-        <div class="product-card">
-
-            <img src="images/product3.jpg" alt="First Aid Kit">
-
-            <h3>First Aid Kit</h3>
-
-            <p>
-                Complete first aid kit for home and travel.
-            </p>
-
-            <span class="price">$25</span>
-
-            <a href="#" class="product-btn">Buy Now</a>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= Why Choose Us ================= -->
-
-<section class="why-us">
-
-    <div class="section-title">
-
-        <h2>Why Choose Us</h2>
-
-        <p>We care about your health every day.</p>
-
-    </div>
-
-    <div class="why-container">
-
-        <div class="why-card">
-
-            <i class="fa-solid fa-shield-heart"></i>
-
-            <h3>Trusted Medicines</h3>
-
-            <p>
-                We provide only certified and original medicines.
-            </p>
-
-        </div>
-
-        <div class="why-card">
-
-            <i class="fa-solid fa-clock"></i>
-
-            <h3>24/7 Support</h3>
-
-            <p>
-                Professional pharmacists are always available.
-            </p>
-
-        </div>
-
-        <div class="why-card">
-
-            <i class="fa-solid fa-truck-medical"></i>
-
-            <h3>Fast Delivery</h3>
-
-            <p>
-                Receive your medicines quickly and safely.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= Statistics ================= -->
-
-<section class="stats">
-
-    <div class="stat-box">
-        <h2 class="counter" data-target="15">0</h2>
-        <p>Years Experience</p>
-    </div>
-
-    <div class="stat-box">
-        <h2 class="counter" data-target="5000">0</h2>
-        <p>Happy Customers</p>
-    </div>
-
-    <div class="stat-box">
-        <h2 class="counter" data-target="300">0</h2>
-        <p>Medicines Available</p>
-    </div>
-
-    <div class="stat-box">
-        <h2 class="counter" data-target="24">0</h2>
-        <p>Hours Support</p>
-    </div>
-
-</section>
-<!-- ================= Testimonials ================= -->
-
-<section class="testimonials">
-
-    <div class="section-title">
-        <h2>What Our Customers Say</h2>
-        <p>Trusted by thousands of happy customers.</p>
-    </div>
-
-    <div class="testimonial-container">
-
-        <div class="testimonial-card">
-            <img src="images/user1.jpg" alt="Customer">
-            <h3>Sarah Ahmed</h3>
-            <p>
-                Excellent service and fast delivery.
-                I always buy my medicines from PharmaCare.
-            </p>
-        </div>
-
-        <div class="testimonial-card">
-            <img src="images/user2.jpg" alt="Customer">
-            <h3>Mohamed Ali</h3>
-            <p>
-                Professional pharmacists and genuine medicines.
-                Highly recommended.
-            </p>
-        </div>
-
-        <div class="testimonial-card">
-            <img src="images/user3.jpg" alt="Customer">
-            <h3>Fatma Hassan</h3>
-            <p>
-                Clean website, easy ordering, and amazing support.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= FAQ ================= -->
-
-<section class="faq">
-
-    <div class="section-title">
-        <h2>Frequently Asked Questions</h2>
-    </div>
-
-    <div class="faq-item">
-        <h3>Do you provide home delivery?</h3>
-        <p>Yes, we offer fast and secure home delivery.</p>
-    </div>
-
-    <div class="faq-item">
-        <h3>Can I order medicines online?</h3>
-        <p>Yes, you can place your order through our website.</p>
-    </div>
-
-    <div class="faq-item">
-        <h3>Are all medicines authentic?</h3>
-        <p>Yes, all our medicines come from trusted suppliers.</p>
-    </div>
-
-</section>
-
-<!-- ================= Contact ================= -->
-
-<section class="contact" id="contact">
-
-    <div class="section-title">
-        <h2>Contact Us</h2>
-        <p>We are always ready to help you.</p>
-    </div>
-
-    <form>
-
-        <input type="text" placeholder="Full Name" required>
-
-        <input type="email" placeholder="Email Address" required>
-
-        <input type="tel" placeholder="Phone Number">
-
-        <textarea placeholder="Your Message" required></textarea>
-
-        <button type="submit">Send Message</button>
-
-    </form>
-
-</section>
-
-<!-- ================= Google Map ================= -->
-
-<section class="map">
-
-    <iframe
-        src="https://www.google.com/maps?q=Cairo&output=embed"
-        loading="lazy">
-    </iframe>
-
-</section>
-
-<!-- ================= Footer ================= -->
-
-<footer>
-
-    <div class="footer-content">
-
-        <h2>PharmaCare</h2>
-
-        <p>Your trusted healthcare partner.</p>
-
-        <div class="social-icons">
-
-            <a href="#"><i class="fab fa-facebook-f"></i></a>
-
-            <a href="#"><i class="fab fa-instagram"></i></a>
-
-            <a href="#"><i class="fab fa-twitter"></i></a>
-
-            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-
-        </div>
-
-        <p class="copyright">
-            © 2026 PharmaCare. All Rights Reserved.
-        </p>
-
-    </div>
+<p class="mb-0">
+© 2026 Flower Shop
+</p>
 
 </footer>
 
-<!-- WhatsApp -->
-
-<a href="https://wa.me/201000000000"
-class="whatsapp"
-target="_blank">
-
-<i class="fab fa-whatsapp"></i>
-
-</a>
-
-<!-- Back To Top -->
-
-<button id="topBtn">
-
-<i class="fa-solid fa-arrow-up"></i>
-
-</button>
-
 <script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
